@@ -138,12 +138,12 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 ### Editable data grid / spreadsheet
 
-* [Handsontable](https://github.com/handsontable/handsontable) ⭐ 22,080 | 🐛 22 | 🌐 TypeScript | 📅 2026-11-28 - [demo](https://handsontable.com/demo) - [docs](https://handsontable.com/docs/react-data-grid/) - Data Grid with spreadsheet-like UI supporting React, Angular, TypeScript and JavaScript.
-* [AG Grid](https://github.com/ag-grid/ag-grid) ⭐ 15,703 | 🐛 87 | 🌐 TypeScript | 📅 2026-11-29 - Advanced Data Grid / Data Table supporting Javascript / React / AngularJS / Web Components.
+* [Handsontable](https://github.com/handsontable/handsontable) ⭐ 22,081 | 🐛 22 | 🌐 TypeScript | 📅 2026-12-01 - [demo](https://handsontable.com/demo) - [docs](https://handsontable.com/docs/react-data-grid/) - Data Grid with spreadsheet-like UI supporting React, Angular, TypeScript and JavaScript.
+* [AG Grid](https://github.com/ag-grid/ag-grid) ⭐ 15,705 | 🐛 90 | 🌐 TypeScript | 📅 2026-12-01 - Advanced Data Grid / Data Table supporting Javascript / React / AngularJS / Web Components.
 * [react-data-grid](https://github.com/adazzle/react-data-grid) ⭐ 7,690 | 🐛 80 | 🌐 TypeScript | 📅 2026-11-25 - Excel-like grid.
-* [MUI X Data grid](https://github.com/mui/mui-x) ⭐ 5,882 | 🐛 1,188 | 🌐 TypeScript | 📅 2026-11-29 - [demo/docs](https://mui.com/x/react-data-grid/) - Fast and customizable data grid with advanced features for power users and complex use cases.
+* [MUI X Data grid](https://github.com/mui/mui-x) ⭐ 5,881 | 🐛 1,189 | 🌐 TypeScript | 📅 2026-12-01 - [demo/docs](https://mui.com/x/react-data-grid/) - Fast and customizable data grid with advanced features for power users and complex use cases.
 * [fortune-sheet](https://github.com/ruilisi/fortune-sheet) ⭐ 3,754 | 🐛 101 | 🌐 TypeScript | 📅 2025-12-15 - An online spreedsheet component that provides out-of-the-box features just like Excel.
-* [revo-grid](https://github.com/revolist/revogrid) ⭐ 3,468 | 🐛 15 | 🌐 TypeScript | 📅 2026-11-29 - [demo/docs](https://revolist.github.io/revogrid/) - Powerfull Data Grid for React / AngularJS / Vue / Web Components with advanced customization.
+* [revo-grid](https://github.com/revolist/revogrid) ⭐ 3,469 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-30 - [demo/docs](https://revolist.github.io/revogrid/) - Powerfull Data Grid for React / AngularJS / Vue / Web Components with advanced customization.
 * [ReactGrid](https://github.com/silevis/reactgrid) ⭐ 1,671 | 🐛 56 | 🌐 TypeScript | 📅 2025-04-16 - [demo/docs](https://reactgrid.com/docs/) - Add spreadsheet-like behavior to your app
 * [gigatables-react](https://github.com/GigaTables/reactables) ⭐ 151 | 🐛 13 | 🌐 JavaScript | 📅 2023-01-24 - Sorting, pagination/infinite scroll, global/column search, AJAX CRUD, and more.
 * [SheetXL](https://github.com/sheetxl/sheetxl) ⭐ 35 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-19 – A high-performance spreadsheet grid. TypeScript, ESM, Node/browser, Excel-compatible functions.
@@ -152,13 +152,13 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 ### Table
 
-* [TanStack Table](https://github.com/tannerlinsley/react-table) ⭐ 28,657 | 🐛 100 | 🌐 TypeScript | 📅 2026-11-24 - [demo](https://tanstack.com/table/v8/docs/examples/react/basic) - Headless UI for building powerful tables & datagrids
+* [TanStack Table](https://github.com/tannerlinsley/react-table) ⭐ 28,667 | 🐛 98 | 🌐 TypeScript | 📅 2026-11-24 - [demo](https://tanstack.com/table/v8/docs/examples/react/basic) - Headless UI for building powerful tables & datagrids
 
 * [material-table](https://github.com/mbrn/material-table) ⭐ 3,476 | 🐛 4 | 🌐 JavaScript | 📅 2026-05-04 - [demo/docs](https://material-table.com/) - Built on Material UI, plus: grouping, tree data, expandable rows, export, inline editing
 
 * [mui-datatables](https://github.com/gregnb/mui-datatables) ⭐ 2,696 | 🐛 646 | 🌐 JavaScript | 📅 2024-05-13 - Built on Material UI. Search, styling, filtering, resize/hide columns, export, print, select/expand rows.
 
-* [react-data-table](https://github.com/jbetancur/react-data-table-component) ⭐ 2,234 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-12 - [demo/docs](https://jbetancur.github.io/react-data-table-component/?) - accessible, responsive, themable, declaratively configurable table with sorting, selectable rows, expandable rows, pagination
+* [react-data-table](https://github.com/jbetancur/react-data-table-component) ⭐ 2,233 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-12 - [demo/docs](https://jbetancur.github.io/react-data-table-component/?) - accessible, responsive, themable, declaratively configurable table with sorting, selectable rows, expandable rows, pagination
 
 * [Material-React-Table](https://github.com/KevinVandy/material-react-table) ⭐ 1,808 | 🐛 170 | 🌐 TypeScript | 📅 2026-06-05 - A fully featured Material UI V5 implementation of TanStack React Table V8, written from the ground up in TypeScript
 
@@ -170,7 +170,7 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 * [rsuite-table](https://github.com/rsuite/rsuite-table) ⭐ 740 | 🐛 51 | 🌐 TypeScript | 📅 2026-11-26 - [demo/docs](http://rsuite.github.io/rsuite-table/) - A table component that supports virtualized.
 
-* [simple-table](https://github.com/petera2c/simple-table) ⭐ 235 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-25 - [demo](https://www.simple-table.com/examples) - [docs](https://www.simple-table.com/docs) - Lightweight, fast and feature rich. Sorting/filtering, virtualization, tree data, nested headers, pinned columns, customized styling etc.
+* [simple-table](https://github.com/petera2c/simple-table) ⭐ 235 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-30 - [demo](https://www.simple-table.com/examples) - [docs](https://www.simple-table.com/docs) - Lightweight, fast and feature rich. Sorting/filtering, virtualization, tree data, nested headers, pinned columns, customized styling etc.
 
 * [DevExtreme React Grid](https://devexpress.github.io/devextreme-reactive/react/grid/) - High-performance plugin-based data grid for Bootstrap and Material Design.
 
@@ -182,7 +182,7 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 * [react-window](https://github.com/bvaughn/react-window) ⭐ 17,214 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-21 - [demo](https://react-window.now.sh/) - React components for efficiently rendering large lists and tabular data
 * [react-lazyload](https://github.com/jasonslyvia/react-lazyload) ⭐ 5,880 | 🐛 160 | 🌐 JavaScript | 📅 2024-04-01 - Lazyload your Component, Image or anything else where the performance matters.
-* [virtua](https://github.com/inokawa/virtua) ⭐ 3,774 | 🐛 43 | 🌐 TypeScript | 📅 2026-11-25 - [demo](https://inokawa.github.io/virtua/) - A zero-config, fast and small (\~3kB) virtual list component for React, Vue and Solid.
+* [virtua](https://github.com/inokawa/virtua) ⭐ 3,774 | 🐛 43 | 🌐 TypeScript | 📅 2026-11-30 - [demo](https://inokawa.github.io/virtua/) - A zero-config, fast and small (\~3kB) virtual list component for React, Vue and Solid.
 * [@egjs/react-infinitegrid](https://github.com/naver/egjs-infinitegrid/blob/master/packages/react-infinitegrid) ⭐ 2,365 | 🐛 3 | 🌐 TypeScript | 📅 2026-10-30 - [npm](https://www.npmjs.com/package/@egjs/react-infinitegrid) - [demo](https://naver.github.io/egjs-infinitegrid/storybook/) - A module used to arrange card elements including content infinitely according to various layout types.
 * [react-list](https://github.com/orgsync/react-list) ⭐ 1,969 | 🐛 72 | 🌐 JavaScript | 📅 2026-07-02 - A versatile infinite scroll React component.
 * [@af-utils/virtual](https://github.com/nowaalex/af-utils) ⭐ 81 | 🐛 2 | 🌐 TypeScript | 📅 2026-10-03 - [demo/docs](https://af-utils.com/virtual) - Render large scrollable lists and grids.
@@ -191,8 +191,8 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 *Display overlay / modal / alert / dialog / lightbox / popup*
 
-* [sweetalert2](https://github.com/sweetalert2/sweetalert2) ⭐ 18,100 | 🐛 4 | 🌐 JavaScript | 📅 2026-11-24 - [demo/docs](https://sweetalert2.github.io/) - A beautiful, responsive, highly customizable and accessible (WAI-ARIA) replacement for JavaScript's popup boxes. Zero dependencies.
-* [react-modal](https://github.com/reactjs/react-modal) ⭐ 7,404 | 🐛 215 | 🌐 JavaScript | 📅 2026-03-02 - Accessible modal dialog component for React.
+* [sweetalert2](https://github.com/sweetalert2/sweetalert2) ⭐ 18,100 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-24 - [demo/docs](https://sweetalert2.github.io/) - A beautiful, responsive, highly customizable and accessible (WAI-ARIA) replacement for JavaScript's popup boxes. Zero dependencies.
+* [react-modal](https://github.com/reactjs/react-modal) ⭐ 7,405 | 🐛 215 | 🌐 JavaScript | 📅 2026-03-02 - Accessible modal dialog component for React.
 * [react-aria-modal](https://github.com/davidtheclark/react-aria-modal) ⭐ 1,034 | 🐛 32 | 🌐 JavaScript | 📅 2023-10-30 - A fully accessible and flexible React modal built according WAI-ARIA Authoring Practices.
 * [sweetalert2-react-content](https://github.com/sweetalert2/sweetalert2-react-content) ⭐ 728 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-24 - Official SweetAlert2 enhancer adding support for React elements as content
 * [reoverlay](https://github.com/hiradary/reoverlay) ⭐ 156 | 🐛 16 | 🌐 TypeScript | 📅 2026-04-25 - [demo](https://hiradary.github.io/reoverlay/) - The missing solution for managing modals.
@@ -204,7 +204,7 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 * 🚀 [react-toastify](https://github.com/fkhadra/react-toastify) ⭐ 13,439 | 🐛 82 | 🌐 TypeScript | 📅 2026-10-28 - [demo](https://fkhadra.github.io/react-toastify/) - best bet out there at the moment. Hooks support. No refs.
 * [react-hot-toast](https://github.com/timolins/react-hot-toast) ⭐ 10,992 | 🐛 143 | 🌐 TypeScript | 📅 2026-09-16 - [demo](https://react-hot-toast.com/) - Smoking hot Notifications for React. Lightweight, customizable and beautiful by default.
-* [reapop](https://github.com/LouisBarranqueiro/reapop) ⭐ 1,560 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-28 - A React & Redux notifications system.
+* [reapop](https://github.com/LouisBarranqueiro/reapop) ⭐ 1,560 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-30 - A React & Redux notifications system.
 * [react-notifications-component](https://github.com/teodosii/react-notifications-component) ⭐ 1,274 | 🐛 18 | 🌐 TypeScript | 📅 2023-08-28 - [demo](https://teodosii.github.io/react-notifications-component/) - Highly customizable and easy-to-use component for notifications.
 * [react-local-toast](https://github.com/OlegWock/react-local-toast) ⭐ 135 | 🐛 1 | 🌐 TypeScript | 📅 2024-05-02 - [demo](https://react-local-toast.netlify.app/showcase/) - [docs](https://react-local-toast.netlify.app/tutorial) - show feedback linked to particular component instead of app-wide toasts.
 * [react-toast](https://github.com/moharnadreza/react-toast) ⭐ 85 | 🐛 2 | 🌐 TypeScript | 📅 2023-04-20 - [demo](https://codesandbox.io/s/byqvk) - [docs](https://github.com/moharnadreza/react-toast/blob/main/README.md) ⭐ 85 | 🐛 2 | 🌐 TypeScript | 📅 2023-04-20 - Minimal toast notifications.
@@ -214,7 +214,7 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 ### Tooltip
 
-* [react-tooltip](https://github.com/wwayne/react-tooltip) ⭐ 3,825 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-17 - React tooltip component.
+* [react-tooltip](https://github.com/wwayne/react-tooltip) ⭐ 3,824 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-17 - React tooltip component.
 
 ### Menu
 
@@ -230,12 +230,12 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 *Fixed headers / scroll-up headers / sticky elements*
 
-* [react-headroom](https://github.com/KyleAMathews/react-headroom) ⭐ 1,870 | 🐛 25 | 🌐 JavaScript | 📅 2026-11-19 - Hide your header until you need it.
+* [react-headroom](https://github.com/KyleAMathews/react-headroom) ⭐ 1,870 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-30 - Hide your header until you need it.
 * [react-stickynode](https://github.com/yahoo/react-stickynode) ⭐ 1,334 | 🐛 22 | 🌐 JavaScript | 📅 2026-02-02 - A performant and comprehensive React sticky.
 
 ### Tabs
 
-* [react-tabs](https://github.com/reactjs/react-tabs) ⭐ 3,142 | 🐛 57 | 🌐 JavaScript | 📅 2026-11-29 - React tabs component.
+* [react-tabs](https://github.com/reactjs/react-tabs) ⭐ 3,142 | 🐛 58 | 🌐 JavaScript | 📅 2026-12-01 - React tabs component.
 * [react-tabtab](https://github.com/ctxhou/react-tabtab) ⭐ 416 | 🐛 45 | 🌐 JavaScript | 📅 2022-12-10 - React, tabs.
 
 ### Loader
@@ -250,18 +250,18 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 ### Captcha
 
-* [procaptcha](https://github.com/prosopo/captcha) ⭐ 301 | 🐛 52 | 🌐 TypeScript | 📅 2026-11-28 - [demo](https://prosopo.io/) - [docs](https://docs.prosopo.io/) - Privacy focused free CAPTCHA
+* [procaptcha](https://github.com/prosopo/captcha) ⭐ 302 | 🐛 52 | 🌐 TypeScript | 📅 2026-11-30 - [demo](https://prosopo.io/) - [docs](https://docs.prosopo.io/) - Privacy focused free CAPTCHA
 * [react-simple-captcha](https://github.com/masroorejaz/react-simple-captcha) ⭐ 50 | 🐛 1 | 🌐 JavaScript | 📅 2023-12-06 - [npm](https://www.npmjs.com/package/react-simple-captcha) - [demo](https://www.scriptse.com/blog/add-captcha-in-reactjs-application/react-simple-captcha-demo/) - React Simple Captcha is a very powerful, highly customizable and easy to use captcha for React JS.
 
 ### Carousel
 
 * [swiper](https://github.com/nolimits4web/Swiper) ⭐ 41,908 | 🐛 227 | 🌐 TypeScript | 📅 2026-11-27 - [demo](https://swiperjs.com/demos) - [docs](https://swiperjs.com/react) - The most modern free mobile touch slider with hardware accelerated transitions and amazing native behavior.
-* [react-slick](https://github.com/akiran/react-slick) ⭐ 11,908 | 🐛 488 | 🌐 JavaScript | 📅 2025-08-07 - React carousel component.
+* [react-slick](https://github.com/akiran/react-slick) ⭐ 11,909 | 🐛 488 | 🌐 JavaScript | 📅 2025-08-07 - React carousel component.
 * [keen-slider](https://github.com/rcbyr/keen-slider) ⭐ 5,017 | 🐛 149 | 🌐 TypeScript | 📅 2026-01-22 - [demo](https://keen-slider.io/examples/#examples) - Performant carousel/slider with native touch/swipe behavior.
 * [react-awesome-slider](https://github.com/rcaferati/react-awesome-slider) ⭐ 2,973 | 🐛 8 | 🌐 TypeScript | 📅 2026-07-13 - [demo](https://fullpage.caferati.me/) - Fullpage, 3D animated, 60fps media and content slider/carousel.
-* [@egjs/react-flicking](https://github.com/naver/egjs-flicking/blob/master/packages/react-flicking/) ⭐ 2,920 | 🐛 8 | 🌐 TypeScript | 📅 2026-10-29 - [npm](https://www.npmjs.com/package/@egjs/react-flicking) - [demo](https://naver.github.io/egjs-flicking/) - It's reliable, flexible and extendable carousel.
+* [@egjs/react-flicking](https://github.com/naver/egjs-flicking/blob/master/packages/react-flicking/) ⭐ 2,921 | 🐛 8 | 🌐 TypeScript | 📅 2026-10-29 - [npm](https://www.npmjs.com/package/@egjs/react-flicking) - [demo](https://naver.github.io/egjs-flicking/) - It's reliable, flexible and extendable carousel.
 * [react-responsive-carousel](https://github.com/leandrowd/react-responsive-carousel) ⭐ 2,672 | 🐛 4 | 🌐 TypeScript | 📅 2026-10-17 - React.js Responsive Carousel (with Swipe).
-* [pure-react-carousel](https://github.com/express-labs/pure-react-carousel) ⭐ 1,697 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-06 - Built from scratch and not highly opinionated.
+* [pure-react-carousel](https://github.com/express-labs/pure-react-carousel) ⭐ 1,697 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-01 - Built from scratch and not highly opinionated.
 * [react-id-swiper](https://github.com/kidjp85/react-id-swiper) ⭐ 1,477 | 🐛 108 | 🌐 JavaScript | 📅 2023-05-06 - A library to use idangerous Swiper as a ReactJs component
 * [react-instagram-zoom-slider](https://github.com/skozer/react-instagram-zoom-slider) ⭐ 78 | 🐛 39 | 🌐 JavaScript | 📅 2023-01-05 - [demo](https://skozer.github.io/react-instagram-zoom-slider/) - A slider component with pinch to zoom capabilities inspired by Instagram.
 
@@ -280,23 +280,23 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 *Display data in charts / graphs / diagrams*
 
-* [recharts](https://github.com/recharts/recharts) ⭐ 27,791 | 🐛 465 | 🌐 TypeScript | 📅 2026-11-29 - Redefined chart library built with React and D3.
-* [victory](https://github.com/FormidableLabs/victory) ⭐ 11,268 | 🐛 95 | 🌐 HTML | 📅 2026-11-20 - Data viz for React.
+* [recharts](https://github.com/recharts/recharts) ⭐ 27,822 | 🐛 466 | 🌐 TypeScript | 📅 2026-11-30 - Redefined chart library built with React and D3.
+* [victory](https://github.com/FormidableLabs/victory) ⭐ 11,272 | 🐛 95 | 🌐 HTML | 📅 2026-11-20 - Data viz for React.
 * [react-vis](https://github.com/uber/react-vis) ⭐ 8,780 | 🐛 343 | 🌐 JavaScript | 📅 2024-12-18 - Data visualization library based on React and d3.
-* [react-chartjs-2](https://github.com/jerairrest/react-chartjs-2) ⭐ 6,940 | 🐛 111 | 🌐 TypeScript | 📅 2026-11-25 - Common react charting components using Chart.js 2.0.
+* [react-chartjs-2](https://github.com/jerairrest/react-chartjs-2) ⭐ 6,939 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-01 - Common react charting components using Chart.js 2.0.
 * [echarts for react](https://github.com/hustcc/echarts-for-react) ⭐ 5,012 | 🐛 43 | 🌐 TypeScript | 📅 2026-11-17 - Wrapper around beautiful Apache Echarts
-* [react-sparklines](https://github.com/borisyankov/react-sparklines) ⭐ 2,851 | 🐛 63 | 🌐 JavaScript | 📅 2024-09-21 - Beautiful and expressive Sparklines React component.
+* [react-sparklines](https://github.com/borisyankov/react-sparklines) ⭐ 2,850 | 🐛 63 | 🌐 JavaScript | 📅 2024-09-21 - Beautiful and expressive Sparklines React component.
 * [react-google-charts](https://github.com/RakanNimer/react-google-charts) ⭐ 1,719 | 🐛 94 | 🌐 TypeScript | 📅 2025-10-30 - React-google-charts React component.
 * [react-dashboard](https://github.com/flatlogic/react-dashboard) ⭐ 1,648 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-26 - Isomorphic Dashboards.
 * [react-d3-components](https://github.com/codesuki/react-d3-components) ⭐ 1,614 | 🐛 62 | 🌐 JavaScript | 📅 2022-01-11 - D3 Components for React.
 * [react-highcharts](https://github.com/kirjs/react-highcharts) ⭐ 1,242 | 🐛 63 | 🌐 JavaScript | 📅 2022-12-07 - React-highcharts.
 * [react-timeseries-charts](https://github.com/esnet/react-timeseries-charts) ⭐ 877 | 🐛 128 | 🌐 JavaScript | 📅 2023-09-18 - Declarative timeseries charts.
 * [react-chartist](https://github.com/fraserxu/react-chartist) ⭐ 525 | 🐛 7 | 🌐 TypeScript | 📅 2026-10-30 - React component for Chartist.js.
-* [essential js 2 charts](https://github.com/syncfusion/ej2-react-ui-components/tree/master/components/charts) ⭐ 398 | 🐛 21 | 🌐 TypeScript | 📅 2026-11-26 - Beautiful and interactive charts & graphs for react.
+* [essential js 2 charts](https://github.com/syncfusion/ej2-react-ui-components/tree/master/components/charts) ⭐ 398 | 🐛 21 | 🌐 TypeScript | 📅 2026-12-01 - Beautiful and interactive charts & graphs for react.
 * [rumble-charts](https://github.com/rumble-charts/rumble-charts) ⭐ 343 | 🐛 2 | 🌐 TypeScript | 📅 2023-01-07 - React components for building composable and flexible charts.
 * [react-charty](https://github.com/99ff00/react-charty) ⭐ 73 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-10 - [demo](https://99ff00.github.io/react-charty/) - Small but powerful interactive data viz with multiple chart types, animations, zooming, theming.
 * [Flowchart React](https://github.com/joyceworks/flowchart-react) ⭐ 48 | 🐛 2 | 🌐 TypeScript | 📅 2025-01-11 - Flowchart & Flowchart designer for React.js.
-* [EazyChart](https://github.com/Hexastack/eazychart) ⭐ 34 | 🐛 32 | 🌐 TypeScript | 📅 2025-11-06 - [demo](https://docs.eazychart.com/#demos) - [docs](https://docs.eazychart.com) - Easily transform data into meaningful charts
+* [EazyChart](https://github.com/Hexastack/eazychart) ⭐ 35 | 🐛 32 | 🌐 TypeScript | 📅 2025-11-06 - [demo](https://docs.eazychart.com/#demos) - [docs](https://docs.eazychart.com) - Easily transform data into meaningful charts
 * [jscharting-react](https://github.com/jscharting/jscharting-react) ⭐ 20 | 🐛 14 | 🌐 JavaScript | 📅 2023-03-01 – React chart component offering a complete set of chart types and engaging data visualizations with [JSCharting](https://jscharting.com/).
 * [react-muze](https://github.com/chartshq/react-muze) ⭐ 17 | 🐛 4 | 🌐 TypeScript | 📅 2020-10-16 - React wrapper for [muze](https://muzejs.org/)(free data visualization library for creating exploratory data visualizations in browser, using WebAssembly)
 * [semiotic](https://semiotic.nteract.io/) - Semiotic is a data visualization framework for React.
@@ -313,9 +313,9 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 *Display a tree data structure*
 
-* [react-arborist](https://github.com/brimdata/react-arborist) ⭐ 3,723 | 🐛 71 | 🌐 TypeScript | 📅 2026-11-29 - [demo](https://react-arborist.netlify.app/) - A Full-Featured Tree View: headless, virtualized, multi-selectable, drag-n-drop, keyboard navigation, search
+* [react-arborist](https://github.com/brimdata/react-arborist) ⭐ 3,724 | 🐛 69 | 🌐 TypeScript | 📅 2026-11-30 - [demo](https://react-arborist.netlify.app/) - A Full-Featured Tree View: headless, virtualized, multi-selectable, drag-n-drop, keyboard navigation, search
 * [react-complex-tree](https://github.com/lukasbach/react-complex-tree) ⭐ 1,383 | 🐛 33 | 🌐 TypeScript | 📅 2026-08-24 - [demo](https://rct.lukasbach.com/) - [docs](https://rct.lukasbach.com/docs/getstarted) - Unopinionated Accessible Tree Component with Multi-Select, Drag-And-Drop and Search
-* [json-edit-react](https://github.com/CarlosNZ/json-edit-react) ⭐ 657 | 🐛 23 | 🌐 TypeScript | 📅 2026-11-05 - [demo](https://carlosnz.github.io/json-edit-react/) - Highly configurable JSON/Object tree viewer and editor
+* [json-edit-react](https://github.com/CarlosNZ/json-edit-react) ⭐ 658 | 🐛 23 | 🌐 TypeScript | 📅 2026-11-05 - [demo](https://carlosnz.github.io/json-edit-react/) - Highly configurable JSON/Object tree viewer and editor
 * [he-tree-react](https://github.com/phphe/he-tree-react) ⭐ 41 | 🐛 6 | 🌐 TypeScript | 📅 2026-06-08 - [demo](https://he-tree-react.phphe.com/v1/examples) - [docs](https://he-tree-react.phphe.com/) - Tree, customizable UI, flat data, tree data, drag-n-drop, placeholder for drop, foldable, checkbox, virtualized.
 
 ### UI Navigation
@@ -333,7 +333,7 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 ### Audio / Video
 
-* [react-player](https://github.com/CookPete/react-player) ⭐ 10,297 | 🐛 68 | 🌐 TypeScript | 📅 2026-10-03 - A react component for playing a variety of URLs, including YouTube.
+* [react-player](https://github.com/CookPete/react-player) ⭐ 10,295 | 🐛 68 | 🌐 TypeScript | 📅 2026-10-03 - A react component for playing a variety of URLs, including YouTube.
 * [video-react](https://github.com/video-react/video-react) ⭐ 2,725 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-09 - A web video player built for the HTML5 world using React library.
 * [react-youtube](https://github.com/troybetz/react-youtube) ⭐ 1,902 | 🐛 83 | 🌐 TypeScript | 📅 2023-12-19 - React.js powered YouTube player component.
 * [react-soundplayer](https://github.com/soundblogs/react-soundplayer) ⭐ 1,450 | 🐛 33 | 🌐 JavaScript | 📅 2023-01-05 - Create custom SoundCloud players with React.
@@ -346,7 +346,7 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 * [react-map-gl](https://github.com/uber/react-map-gl) ⭐ 8,514 | 🐛 109 | 🌐 TypeScript | 📅 2026-10-24 - A React wrapper for MapboxGL-js and overlay API.
 * [google-map-react](https://github.com/istarkov/google-map-react) ⭐ 6,481 | 🐛 158 | 🌐 JavaScript | 📅 2026-02-17 - Universal google map react component, allows render react components on the google map.
-* [react-leaflet](https://github.com/PaulLeCam/react-leaflet) ⭐ 5,608 | 🐛 49 | 🌐 TypeScript | 📅 2026-11-29 - React components for Leaflet maps.
+* [react-leaflet](https://github.com/PaulLeCam/react-leaflet) ⭐ 5,607 | 🐛 49 | 🌐 TypeScript | 📅 2026-11-29 - React components for Leaflet maps.
 * [pigeon-maps](https://github.com/mariusandra/pigeon-maps) ⭐ 3,518 | 🐛 49 | 🌐 TypeScript | 📅 2025-06-04 - [demo](https://pigeon-maps.js.org/) - ReactJS Maps without external dependencies.
 * [react-geosuggest](https://github.com/ubilabs/react-geosuggest) ⚠️ Archived - A React autosuggest for the Google Maps Places API.
 * [react-svg-map](https://github.com/VictorCazanave/react-svg-map) ⭐ 242 | 🐛 7 | 🌐 JavaScript | 📅 2022-11-19 - [demo](https://victorcazanave.github.io/react-svg-map/) - A set of components to display an interactive SVG map.
@@ -364,10 +364,10 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 *Display images / photos*
 
-* [lightGallery](https://github.com/sachinchoolur/lightGallery) ⭐ 7,064 | 🐛 68 | 🌐 TypeScript | 📅 2026-11-04 - [demo](https://www.lightgalleryjs.com/) - [docs](https://www.lightgalleryjs.com/docs/react/) - Full-featured lightbox gallery component.
+* [lightGallery](https://github.com/sachinchoolur/lightGallery) ⭐ 7,065 | 🐛 68 | 🌐 TypeScript | 📅 2026-11-04 - [demo](https://www.lightgalleryjs.com/) - [docs](https://www.lightgalleryjs.com/docs/react/) - Full-featured lightbox gallery component.
 * [react-image-gallery](https://github.com/xiaolin/react-image-gallery) ⭐ 3,939 | 🐛 14 | 🌐 TypeScript | 📅 2026-05-23 - Responsive image gallery, carousel, image slider react component.
-* [yet-another-react-lightbox](https://github.com/igordanchenko/yet-another-react-lightbox) ⭐ 1,338 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-23 - [demo](https://yet-another-react-lightbox.com/examples) - [docs](https://yet-another-react-lightbox.com/documentation) - React lightbox component.
-* [react-photo-album](https://github.com/igordanchenko/react-photo-album) ⭐ 791 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-23 - [demo](https://react-photo-album.com/examples) - [docs](https://react-photo-album.com/documentation) - Responsive React Photo Gallery.
+* [yet-another-react-lightbox](https://github.com/igordanchenko/yet-another-react-lightbox) ⭐ 1,339 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-30 - [demo](https://yet-another-react-lightbox.com/examples) - [docs](https://yet-another-react-lightbox.com/documentation) - React lightbox component.
+* [react-photo-album](https://github.com/igordanchenko/react-photo-album) ⭐ 791 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-30 - [demo](https://react-photo-album.com/examples) - [docs](https://react-photo-album.com/documentation) - Responsive React Photo Gallery.
 * [react-svg-pan-zoom](https://github.com/chrvadala/react-svg-pan-zoom) ⭐ 694 | 🐛 41 | 🌐 JavaScript | 📅 2024-08-15 - A React component that adds pan and zoom features to SVG.
 * [react-particle-image](https://github.com/malerba118/react-particle-image) ⭐ 507 | 🐛 13 | 🌐 TypeScript | 📅 2023-03-01 - [demo](https://malerba118.github.io/react-particle-image-demo/) - Render images as interactive particles.
 * [react-compare-image](https://github.com/junkboy0315/react-compare-image) ⭐ 410 | 🐛 9 | 🌐 TypeScript | 📅 2026-09-30 - [demo](https://react-compare-image.yuuniworks.com/) - React component to compare two images using a slider.
@@ -381,7 +381,7 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 *Display icons / icon set / emojis*
 
-* [Lucide](https://github.com/lucide-icons/lucide) ⭐ 26,092 | 🐛 285 | 🌐 TypeScript | 📅 2026-11-29 - Beautiful & consistent icon toolkit made by the community. Open-source project and a fork of Feather Icons.
+* [Lucide](https://github.com/lucide-icons/lucide) ⭐ 26,155 | 🐛 263 | 🌐 TypeScript | 📅 2026-12-01 - Beautiful & consistent icon toolkit made by the community. Open-source project and a fork of Feather Icons.
 * [react-icons](https://github.com/gorangajic/react-icons) ⭐ 12,702 | 🐛 244 | 🌐 TypeScript | 📅 2026-10-23 - Svg react icons of popular icon packs using ES6 imports.
 * [react-icomoon](https://github.com/aykutkardas/react-icomoon) ⭐ 245 | 🐛 2 | 🌐 TypeScript | 📅 2026-10-25 - With react-icomoon you can easily use the icons you have selected or created in icomoon.
 * [iconify-react](https://github.com/iconify/iconify-react) ⭐ 224 | 🐛 0 | 🌐 JavaScript | 📅 2021-02-08 - Over 40k icons from 50+ icon sets, including all popular icon and emoji sets.
@@ -392,7 +392,7 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 *Display a control element to paginate*
 
-* [react-paginate](https://github.com/AdeleD/react-paginate) ⭐ 2,762 | 🐛 73 | 🌐 JavaScript | 📅 2025-01-28 - A ReactJS component that creates a pagination.
+* [react-paginate](https://github.com/AdeleD/react-paginate) ⭐ 2,761 | 🐛 73 | 🌐 JavaScript | 📅 2025-01-28 - A ReactJS component that creates a pagination.
 * [react-laravel-paginex](https://github.com/lionix-team/react-laravel-paginex) ⭐ 32 | 🐛 11 | 🌐 JavaScript | 📅 2024-10-03 - Laravel Pagination with ReactJS (customizable).
 * [paginated](https://github.com/makotot/paginated) ⚠️ Archived - React render props & custom hook to build pagination.
 * [react-steps](https://github.com/tkwant/react-steps) ⭐ 19 | 🐛 0 | 🌐 TypeScript | 📅 2022-08-13 - [Demo](https://stepper.tkwant.de/) - Responsive React Stepper.
@@ -401,30 +401,30 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 *Display parsed markdow source*
 
-* [react-markdown](https://github.com/rexxars/react-markdown) ⭐ 15,947 | 🐛 6 | 🌐 JavaScript | 📅 2026-10-03 - Render Markdown as React components.
+* [react-markdown](https://github.com/rexxars/react-markdown) ⭐ 15,946 | 🐛 6 | 🌐 JavaScript | 📅 2026-10-03 - Render Markdown as React components.
 
 ### Canvas
 
 *Sketch input using Canvas or SVG*
 
-* [react-konva](https://github.com/konvajs/react-konva) ⭐ 6,447 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-15 - React Konva is a JavaScript library for drawing complex canvas graphics with bindings to the Konva Framework.
-* [react-sketch](https://github.com/tbolis/react-sketch) ⭐ 707 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-24 - A Sketch tool for React based applications, backed-up by FabricJS
-* [react-sketch-canvas](https://github.com/vinothpandian/react-sketch-canvas) ⭐ 568 | 🐛 15 | 🌐 TypeScript | 📅 2026-11-03 - [Demo](https://vinoth.info/react-sketch-canvas/?path=/story/*) Freehand vector drawing tool for React using SVG as canvas. Accepts input from Mouse, touch, and graphic tablets
+* [react-konva](https://github.com/konvajs/react-konva) ⭐ 6,448 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-15 - React Konva is a JavaScript library for drawing complex canvas graphics with bindings to the Konva Framework.
+* [react-sketch](https://github.com/tbolis/react-sketch) ⭐ 707 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-30 - A Sketch tool for React based applications, backed-up by FabricJS
+* [react-sketch-canvas](https://github.com/vinothpandian/react-sketch-canvas) ⭐ 568 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-30 - [Demo](https://vinoth.info/react-sketch-canvas/?path=/story/*) Freehand vector drawing tool for React using SVG as canvas. Accepts input from Mouse, touch, and graphic tablets
 * [react-heat-map](https://github.com/uiwjs/react-heat-map) ⭐ 286 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-19 - A lightweight calendar heatmap react component built on SVG, customizable version of GitHub's contribution graph.
 
 ### Screenshot
 
-* [html2canvas](https://github.com/niklasvh/html2canvas) ⭐ 31,928 | 🐛 1,055 | 🌐 TypeScript | 📅 2024-07-18 - Take screenshots of any part of your web page using Javascript.
+* [html2canvas](https://github.com/niklasvh/html2canvas) ⭐ 31,926 | 🐛 1,055 | 🌐 TypeScript | 📅 2024-07-18 - Take screenshots of any part of your web page using Javascript.
 
 ### Miscellaneous
 
-* [puck](https://github.com/measuredco/puck) ⭐ 13,783 | 🐛 201 | 🌐 TypeScript | 📅 2026-11-25 - [demo](https://puck-editor-demo.vercel.app/edit) - The self-hosted visual editor for React
-* [react-pdf](https://github.com/wojtekmaj/react-pdf) ⭐ 11,203 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-16 - Display PDFs in your React app as easily as if they were images.
+* [puck](https://github.com/measuredco/puck) ⭐ 13,790 | 🐛 196 | 🌐 TypeScript | 📅 2026-11-30 - [demo](https://puck-editor-demo.vercel.app/edit) - The self-hosted visual editor for React
+* [react-pdf](https://github.com/wojtekmaj/react-pdf) ⭐ 11,203 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-30 - Display PDFs in your React app as easily as if they were images.
 * [react-joyride](https://github.com/gilbarbara/react-joyride) ⭐ 7,901 | 🐛 4 | 🌐 TypeScript | 📅 2026-07-09 - Create walkthroughs and guided tours for your ReactJS apps. Now with standalone tooltips!.
 * [react-resizable-and-movable](https://github.com/bokuweb/react-resizable-and-movable) ⭐ 4,328 | 🐛 181 | 🌐 TypeScript | 📅 2026-05-12 - Resizable and movable component for React.
 * [typography](https://github.com/KyleAMathews/typography.js) ⭐ 3,855 | 🐛 97 | 🌐 JavaScript | 📅 2026-11-13 - A powerful toolkit for building websites with beautiful typography.
 * [react-split-pane](https://github.com/tomkp/react-split-pane) ⭐ 3,386 | 🐛 2 | 🌐 TypeScript | 📅 2026-10-27 - React split-pane component.
-* [react-resizable-box](https://github.com/bokuweb/react-resizable-box) ⭐ 2,666 | 🐛 90 | 🌐 TypeScript | 📅 2026-05-12 - Resizable component for React. #reactjs.
+* [react-resizable-box](https://github.com/bokuweb/react-resizable-box) ⭐ 2,665 | 🐛 90 | 🌐 TypeScript | 📅 2026-05-12 - Resizable component for React. #reactjs.
 * [react-pdf-viewer](https://github.com/phuoc-ng/react-pdf-viewer) ⚠️ Archived - [docs](https://react-pdf-viewer.dev) - A React component to view a PDF document.
 * [react-awesome-query-builder](https://github.com/ukrbublik/react-awesome-query-builder) ⭐ 2,269 | 🐛 163 | 🌐 JavaScript | 📅 2026-03-05 - [demo](https://ukrbublik.github.io/react-awesome-query-builder/) - Visual query builder from form fields, with SQL, MongoDB and JSON export
 * [react-simple-chatbot](https://github.com/LucasBassetti/react-simple-chatbot) ⭐ 1,754 | 🐛 3 | 🌐 TypeScript | 📅 2026-10-29 - [demo](https://github.com/anishagg17/PIzzaBuilder) ⭐ 2 | 🐛 1 | 🌐 JavaScript | 📅 2024-04-23 - A simple chatbot component to create conversation chats.
@@ -456,12 +456,12 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 *Date picker / time picker / datetime picker / date range picker*
 
-* [react-big-calendar](https://github.com/intljusticemission/react-big-calendar) ⭐ 8,765 | 🐛 130 | 🌐 JavaScript | 📅 2026-06-01 - Gcal/outlook like calendar component.
-* [react-datepicker](https://github.com/Hacker0x01/react-datepicker) ⭐ 8,389 | 🐛 95 | 🌐 TypeScript | 📅 2026-04-02 - A simple and reusable datepicker component for React.
-* [react-day-picker](https://github.com/gpbl/react-day-picker) ⭐ 6,865 | 🐛 25 | 🌐 TypeScript | 📅 2026-10-21 - Flexible date picker for React.
-* [react-calendar](https://github.com/wojtekmaj/react-calendar) ⭐ 3,788 | 🐛 23 | 🌐 TypeScript | 📅 2026-11-17 - Ultimate calendar for your React app.
-* [schedule-x](https://github.com/schedule-x/schedule-x) ⭐ 2,614 | 🐛 69 | 🌐 TypeScript | 📅 2026-11-25 - Material design event calendar and date picker components. Demo site: <https://schedule-x.dev/>
-* [react-date-picker](https://github.com/wojtekmaj/react-date-picker) ⭐ 1,356 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-17 - A date picker for your React app.
+* [react-big-calendar](https://github.com/intljusticemission/react-big-calendar) ⭐ 8,765 | 🐛 131 | 🌐 JavaScript | 📅 2026-06-01 - Gcal/outlook like calendar component.
+* [react-datepicker](https://github.com/Hacker0x01/react-datepicker) ⭐ 8,387 | 🐛 95 | 🌐 TypeScript | 📅 2026-04-02 - A simple and reusable datepicker component for React.
+* [react-day-picker](https://github.com/gpbl/react-day-picker) ⭐ 6,864 | 🐛 26 | 🌐 TypeScript | 📅 2026-10-21 - Flexible date picker for React.
+* [react-calendar](https://github.com/wojtekmaj/react-calendar) ⭐ 3,788 | 🐛 23 | 🌐 TypeScript | 📅 2026-11-30 - Ultimate calendar for your React app.
+* [schedule-x](https://github.com/schedule-x/schedule-x) ⭐ 2,614 | 🐛 69 | 🌐 TypeScript | 📅 2026-11-30 - Material design event calendar and date picker components. Demo site: <https://schedule-x.dev/>
+* [react-date-picker](https://github.com/wojtekmaj/react-date-picker) ⭐ 1,356 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-30 - A date picker for your React app.
 * [react-flatpickr](https://github.com/coderhaoxin/react-flatpickr) ⭐ 621 | 🐛 12 | 🌐 TypeScript | 📅 2026-10-28 - Flatpickr for React.
 * [react-timezone-select](https://github.com/ndom91/react-timezone-select) ⭐ 242 | 🐛 2 | 🌐 TypeScript | 📅 2026-10-23 - [demo](https://ndom91.github.io/react-timezone-select/) - Dynamic, succinct timezone select. Based on `react-select`.
 * [date-range-picker](https://github.com/almogtavor/date-range-picker) ⭐ 104 | 🐛 7 | 🌐 JavaScript | 📅 2023-12-30 - [demo](https://almogtavor.github.io/date-range-picker/) - A calendar component that supports date, range & ranges picks.
@@ -479,7 +479,7 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 * [react-credit-cards](https://github.com/amarofashion/react-credit-cards) ⭐ 2,622 | 🐛 33 | 🌐 SCSS | 📅 2024-01-19 - Beautiful credit cards for your payment forms.
 * [react-input-mask](https://github.com/sanniassin/react-input-mask) ⚠️ Archived - [demo](http://sanniassin.github.io/react-input-mask/demo.html) - Yet another react component for input masking.
-* [@lunasec/react-sdk](https://github.com/lunasec-io/lunasec) ⭐ 1,473 | 🐛 97 | 🌐 TypeScript | 📅 2024-05-02 - [docs](https://www.lunasec.io/docs/) - Secure, hardened form components that encrypt/tokenize all data automatically.
+* [@lunasec/react-sdk](https://github.com/lunasec-io/lunasec) ⭐ 1,475 | 🐛 97 | 🌐 TypeScript | 📅 2024-05-02 - [docs](https://www.lunasec.io/docs/) - Secure, hardened form components that encrypt/tokenize all data automatically.
 * [react-payment-inputs](https://github.com/medipass/react-payment-inputs) ⭐ 454 | 🐛 61 | 🌐 JavaScript | 📅 2024-07-21 - [demo](https://medipass.github.io/react-payment-inputs/?path=/story/usepaymentinputs--basic-no-styles) - A zero-dependency container to help with payment card input fields.
 * [react-multi-email](https://github.com/axisj/react-multi-email) ⭐ 316 | 🐛 23 | 🌐 TypeScript | 📅 2026-09-01 - [demo](https://react-multi-email.vercel.app/) - Format multiple emails as the user types.
 * [react-numpad](https://github.com/gpietro/react-numpad) ⭐ 139 | 🐛 11 | 🌐 JavaScript | 📅 2025-08-20 - [demo](https://gpietro.github.io/react-numpad-demo/) - Extensible number pad control for numbers, dates and times.
@@ -502,7 +502,7 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 #### Color Picker
 
-* [react-colorful](https://github.com/omgovich/react-colorful) ⭐ 3,566 | 🐛 27 | 🌐 JavaScript | 📅 2026-11-27 - A tiny (2,5 KB), dependency-free, fast and accessible color picker component.
+* [react-colorful](https://github.com/omgovich/react-colorful) ⭐ 3,565 | 🐛 26 | 🌐 TypeScript | 📅 2026-11-30 - A tiny (2,5 KB), dependency-free, fast and accessible color picker component.
 * [react-color](https://github.com/uiwjs/react-color) ⭐ 574 | 🐛 30 | 🌐 TypeScript | 📅 2026-11-15 - Is a tiny color picker widget component for React apps.
 * [react-input-color](https://github.com/wangzuo/react-input-color) ⭐ 249 | 🐛 11 | 🌐 JavaScript | 📅 2023-04-21 - React input color component with hsv color picker.
 * [coloreact](https://github.com/elrumordelaluz/coloreact) ⭐ 92 | 🐛 21 | 🌐 JavaScript | 📅 2026-04-20 - A tiny Color Picker for React.
@@ -534,9 +534,9 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 *Let the user add multiple tags in a single input*
 
-* [tagify](https://github.com/yairEO/tagify) ⭐ 3,889 | 🐛 75 | 🌐 HTML | 📅 2026-11-28 - [demo & docs](https://yaireo.github.io/tagify/) - Lightweight, efficient Tags input component.
-* [react-tag-input](https://github.com/prakhar1989/react-tags) ⭐ 1,547 | 🐛 111 | 🌐 TypeScript | 📅 2026-10-29 - A fantastically simple tagging component for your React projects.
-* [react-tagsinput](https://github.com/olahol/react-tagsinput) ⭐ 1,356 | 🐛 24 | 🌐 JavaScript | 📅 2026-10-29 - A simple react component for inputing tags.
+* [tagify](https://github.com/yairEO/tagify) ⭐ 3,889 | 🐛 75 | 🌐 HTML | 📅 2026-11-30 - [demo & docs](https://yaireo.github.io/tagify/) - Lightweight, efficient Tags input component.
+* [react-tag-input](https://github.com/prakhar1989/react-tags) ⭐ 1,548 | 🐛 111 | 🌐 TypeScript | 📅 2026-10-29 - A fantastically simple tagging component for your React projects.
+* [react-tagsinput](https://github.com/olahol/react-tagsinput) ⭐ 1,357 | 🐛 24 | 🌐 JavaScript | 📅 2026-10-29 - A simple react component for inputing tags.
 * [react-tokeninput](https://github.com/instructure-react/react-tokeninput) ⭐ 150 | 🐛 11 | 🌐 JavaScript | 📅 2018-09-14 - Tokeninput component for React.
 
 #### Autosize Input / Textarea
@@ -549,13 +549,13 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 * [react-rating](https://github.com/smastrom/react-rating) ⭐ 381 | 🐛 4 | 🌐 TypeScript | 📅 2026-06-06 - [demo](https://react-rating.onrender.com/) - Zero-dependency, highly customizable rating component.
 * [react-star-rating-input](https://github.com/ikr/react-star-rating-input) ⭐ 55 | 🐛 0 | 🌐 TypeScript | 📅 2018-08-02 - React.js component for entering 0-5 (or more) stars.
-* [react-awesome-stars-rating](https://github.com/fedoryakubovich/react-awesome-stars-rating) ⭐ 41 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-27 - [demo](https://react-awesome-stars-rating.herokuapp.com/) - The star rating component with accessibility.
+* [react-awesome-stars-rating](https://github.com/fedoryakubovich/react-awesome-stars-rating) ⭐ 41 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-30 - [demo](https://react-awesome-stars-rating.herokuapp.com/) - The star rating component with accessibility.
 
 #### Drag and Drop
 
 * [react-beautiful-dnd](https://github.com/atlassian/react-beautiful-dnd) ⚠️ Archived - Beautiful and accessible drag and drop for lists with React
 * [react-dnd](https://github.com/gaearon/react-dnd) ⭐ 21,621 | 🐛 473 | 🌐 TypeScript | 📅 2025-07-06 - Drag and Drop for React.
-* [react-dropzone](https://github.com/okonet/react-dropzone) ⭐ 11,023 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-29 - Simple HTML5 drag-drop zone with React.js.
+* [react-dropzone](https://github.com/okonet/react-dropzone) ⭐ 11,024 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-29 - Simple HTML5 drag-drop zone with React.js.
 * [react-draggable](https://github.com/mzabriskie/react-draggable) ⭐ 9,290 | 🐛 61 | 🌐 JavaScript | 📅 2026-11-19 - React draggable component.
 * [neodrag](https://github.com/PuruVJ/neodrag) ⭐ 2,452 | 🐛 81 | 🌐 TypeScript | 📅 2026-11-27 - Multi-framework libraries for dragging. Choose your framework, the dragging API behavior will stay the same.
 * [react-movable](https://github.com/tajo/react-movable) ⭐ 1,673 | 🐛 10 | 🌐 TypeScript | 📅 2025-07-14 - Accessible and minimalistic (<4kB gzipped) library for vertical drag and drop in lists and tables.
@@ -567,13 +567,13 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 *Let the user define an order on a list*
 
-* [sortablejs](https://github.com/SortableJS/Sortable) ⭐ 31,214 | 🐛 533 | 🌐 JavaScript | 📅 2026-03-24 - Lists reorderable by drag-and-drop, within and among lists.
+* [sortablejs](https://github.com/SortableJS/Sortable) ⭐ 31,213 | 🐛 533 | 🌐 JavaScript | 📅 2026-03-24 - Lists reorderable by drag-and-drop, within and among lists.
 * [react-anything-sortable](https://github.com/jasonslyvia/react-anything-sortable) ⭐ 458 | 🐛 14 | 🌐 JavaScript | 📅 2018-03-16 - Sort any children with touch support and IE8 compatibility.
 
 #### Rich Text Editor
 
-* [tiptap](https://github.com/ueberdosis/tiptap) ⭐ 39,167 | 🐛 965 | 🌐 TypeScript | 📅 2026-11-28 - [demo](https://tiptap.dev/) - [docs](https://tiptap.dev/introduction) - The headless editor framework for web artisans.
-* [slate](https://github.com/ianstormtaylor/slate) ⭐ 31,754 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-21 - [demo](http://slatejs.org/) - [docs](https://docs.slatejs.org/) - A completely customizable framework for building rich text editors.
+* [tiptap](https://github.com/ueberdosis/tiptap) ⭐ 39,178 | 🐛 969 | 🌐 TypeScript | 📅 2026-11-30 - [demo](https://tiptap.dev/) - [docs](https://tiptap.dev/introduction) - The headless editor framework for web artisans.
+* [slate](https://github.com/ianstormtaylor/slate) ⭐ 31,752 | 🐛 18 | 🌐 TypeScript | 📅 2026-12-01 - [demo](http://slatejs.org/) - [docs](https://docs.slatejs.org/) - A completely customizable framework for building rich text editors.
 * [draft-js](https://github.com/facebook/draft-js) ⚠️ Archived - A React framework for building text editors.
 * [react-quill](https://github.com/zenoamaro/react-quill) ⭐ 6,995 | 🐛 433 | 🌐 JavaScript | 📅 2026-11-25 - Quill wrapper.
 * [react-draft-wysiwyg](https://github.com/jpuri/react-draft-wysiwyg) ⭐ 6,446 | 🐛 750 | 🌐 JavaScript | 📅 2024-12-01 - WYSIWYG editor build on top of [DraftJS](https://draftjs.org/).
@@ -581,7 +581,7 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 * [remirror](https://github.com/remirror/remirror) ⭐ 3,029 | 🐛 209 | 🌐 TypeScript | 📅 2026-11-11 - [demo](https://remirror.io/playground) - [docs](https://remirror.io/docs) - ProseMirror toolkit for React.
 * [react-codemirror](https://github.com/uiwjs/react-codemirror) ⭐ 2,264 | 🐛 171 | 🌐 TypeScript | 📅 2026-11-24 - [demo](https://uiwjs.github.io/react-codemirror/) - CodeMirror component for React.
 * [react-simple-code-editor](https://github.com/satya164/react-simple-code-editor) ⭐ 1,729 | 🐛 45 | 🌐 TypeScript | 📅 2024-07-04 - Simple no-frills code editor with syntax highlighting
-* [react-contenteditable](https://github.com/lovasoa/react-contenteditable) ⭐ 1,671 | 🐛 48 | 🌐 TypeScript | 📅 2023-03-15 - React component for a div with editable contents.
+* [react-contenteditable](https://github.com/lovasoa/react-contenteditable) ⭐ 1,670 | 🐛 48 | 🌐 TypeScript | 📅 2023-03-15 - React component for a div with editable contents.
 * [alloyeditor](https://github.com/liferay/alloy-editor) ⭐ 1,407 | 🐛 96 | 🌐 JavaScript | 📅 2023-10-24 - WYSIWYG editor based on CKEditor with completely rewritten UI.
 * [megadraft](https://github.com/globocom/megadraft) ⭐ 1,221 | 🐛 25 | 🌐 JavaScript | 📅 2025-11-13 - Rich Text editor built on top of draft.js.
 * [edtr-io](https://github.com/edtr-io/edtr-io) ⚠️ Archived - [demo](https://edtr.io/) - [docs](https://edtr.io/docs/getting-started) - WYSIWYG in-line web editor with plugins.
@@ -635,7 +635,7 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 *Components to layout the app's UI*
 
-* [react-grid-layout](https://github.com/STRML/react-grid-layout) ⭐ 22,501 | 🐛 22 | 🌐 TypeScript | 📅 2026-11-19 - A draggable and resizable grid layout with responsive breakpoints, for React.
+* [react-grid-layout](https://github.com/STRML/react-grid-layout) ⭐ 22,500 | 🐛 21 | 🌐 TypeScript | 📅 2026-11-19 - A draggable and resizable grid layout with responsive breakpoints, for React.
 * [autoresponsive-react](https://github.com/xudafeng/autoresponsive-react) ⭐ 1,587 | 🐛 0 | 🌐 JavaScript | 📅 2025-12-06 - Auto responsive grid layout library.
 * [react-masonry-component](https://github.com/eiriklv/react-masonry-component) ⭐ 1,468 | 🐛 61 | 🌐 JavaScript | 📅 2025-03-04 - Wrapper for @desandro's Masonry.
 * [react-spaces](https://github.com/aeagle/react-spaces) ⭐ 1,313 | 🐛 23 | 🌐 TypeScript | 📅 2026-10-25 - [demo/docs](https://www.allaneagle.com/react-spaces/demo/) - Nestable anchored, resizable, scrollable components.
@@ -654,10 +654,10 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 *Animate transitions*
 
-* [framer-motion](https://github.com/framer/motion) ⭐ 35,823 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-29 - An animation and gesture library.
-* [react-spring](https://github.com/react-spring/react-spring) ⭐ 29,359 | 🐛 76 | 🌐 TypeScript | 📅 2026-11-27 - A spring physics based animation library.
-* [react-motion](https://github.com/chenglou/react-motion) ⭐ 21,911 | 🐛 192 | 🌐 JavaScript | 📅 2024-01-05 - A spring that solves your animation problems.
-* [react-tsparticles](https://github.com/matteobruni/tsparticles/blob/master/components/react/README.md) ⭐ 9,139 | 🐛 32 | 🌐 TypeScript | 📅 2026-11-29 - A lightweight component to easily create interactive particles animations
+* [framer-motion](https://github.com/framer/motion) ⭐ 35,904 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-01 - An animation and gesture library.
+* [react-spring](https://github.com/react-spring/react-spring) ⭐ 29,357 | 🐛 76 | 🌐 TypeScript | 📅 2026-12-01 - A spring physics based animation library.
+* [react-motion](https://github.com/chenglou/react-motion) ⭐ 21,912 | 🐛 192 | 🌐 JavaScript | 📅 2024-01-05 - A spring that solves your animation problems.
+* [react-tsparticles](https://github.com/matteobruni/tsparticles/blob/master/components/react/README.md) ⭐ 9,141 | 🐛 32 | 🌐 TypeScript | 📅 2026-12-01 - A lightweight component to easily create interactive particles animations
 * [react-flip-move](https://github.com/joshwcomeau/react-flip-move) ⭐ 4,135 | 🐛 35 | 🌐 JavaScript | 📅 2022-12-06 - Effortless animation between DOM changes (eg. list reordering) using the FLIP technique.
 * [react-router-transition](https://github.com/maisano/react-router-transition) ⭐ 2,572 | 🐛 28 | 🌐 JavaScript | 📅 2021-04-30 - Transitions built for react-router, powered by react-motion.
 * [react-anime](https://github.com/stelatech/react-anime) ⭐ 1,566 | 🐛 27 | 🌐 TypeScript | 📅 2023-02-27 - A super easy animation library.
@@ -688,25 +688,25 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 *Set of components + responsive layout system*
 
-* [shadcn/ui](https://github.com/shadcn-ui/ui) ⭐ 129,433 | 🐛 1,759 | 🌐 TypeScript | 📅 2026-11-27 - [demo](https://ui.shadcn.com/examples/mail) - [docs](https://ui.shadcn.com/docs) - Beautifully designed components that you can copy and paste into your apps.
-* [ant-design](https://github.com/ant-design/ant-design) ⭐ 100,422 | 🐛 1,157 | 🌐 TypeScript | 📅 2026-11-29 - [demo/docs](https://ant.design/docs/react/introduce) - A UI Design Language from China. Individual [components](http://react-component.github.io/) available.
-* [chakra-ui](https://github.com/chakra-ui/chakra-ui) ⭐ 40,762 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-29 - [demo/docs](https://chakra-ui.com) - Simple, Modular & Accessible UI Components for your React Applications.
-* [Mantine](https://github.com/mantinedev/mantine) ⭐ 32,040 | 🐛 47 | 🌐 TypeScript | 📅 2026-11-28 - [demo/docs](https://mantine.dev/) - A fully featured library with 100+ hooks and components with native dark theme support
-* [react-bootstrap](https://github.com/react-bootstrap/react-bootstrap) ⭐ 22,615 | 🐛 186 | 🌐 TypeScript | 📅 2026-11-26 - Bootstrap components built with React.
-* [fluentui](https://github.com/microsoft/fluentui) ⭐ 20,441 | 🐛 807 | 🌐 TypeScript | 📅 2026-11-29 - UX frameworks for creating beautiful, cross-platform apps that share code, design, and interaction behavior.
+* [shadcn/ui](https://github.com/shadcn-ui/ui) ⭐ 129,571 | 🐛 1,746 | 🌐 TypeScript | 📅 2026-11-30 - [demo](https://ui.shadcn.com/examples/mail) - [docs](https://ui.shadcn.com/docs) - Beautifully designed components that you can copy and paste into your apps.
+* [ant-design](https://github.com/ant-design/ant-design) ⭐ 100,444 | 🐛 1,162 | 🌐 TypeScript | 📅 2026-12-01 - [demo/docs](https://ant.design/docs/react/introduce) - A UI Design Language from China. Individual [components](http://react-component.github.io/) available.
+* [chakra-ui](https://github.com/chakra-ui/chakra-ui) ⭐ 40,760 | 🐛 21 | 🌐 TypeScript | 📅 2026-12-01 - [demo/docs](https://chakra-ui.com) - Simple, Modular & Accessible UI Components for your React Applications.
+* [Mantine](https://github.com/mantinedev/mantine) ⭐ 32,042 | 🐛 55 | 🌐 TypeScript | 📅 2026-11-28 - [demo/docs](https://mantine.dev/) - A fully featured library with 100+ hooks and components with native dark theme support
+* [react-bootstrap](https://github.com/react-bootstrap/react-bootstrap) ⭐ 22,614 | 🐛 186 | 🌐 TypeScript | 📅 2026-11-26 - Bootstrap components built with React.
+* [fluentui](https://github.com/microsoft/fluentui) ⭐ 20,440 | 🐛 786 | 🌐 TypeScript | 📅 2026-11-30 - UX frameworks for creating beautiful, cross-platform apps that share code, design, and interaction behavior.
 * [semantic-ui-react](https://github.com/Semantic-Org/Semantic-UI-React) ⭐ 13,190 | 🐛 249 | 🌐 JavaScript | 📅 2024-11-22 - The official Semantic-UI-React integration.
 * [evergreen](https://github.com/segmentio/evergreen) ⭐ 12,426 | 🐛 79 | 🌐 JavaScript | 📅 2026-06-25 - [demo/docs](https://evergreen.segment.com) - Evergreen React UI Framework by Segment.
-* [semi-design](https://github.com/DouyinFE/semi-design) ⭐ 10,506 | 🐛 145 | 🌐 TypeScript | 📅 2026-11-24 - [demo/docs](https://semi.design/) - A modern, comprehensive, flexible design system.
-* [carbon](https://github.com/carbon-design-system/carbon) ⭐ 9,661 | 🐛 1,181 | 🌐 TypeScript | 📅 2026-11-29 - [demo/docs](https://www.carbondesignsystem.com/) - A design system built by IBM.
-* [reakit](https://github.com/ariakit/ariakit) ⭐ 8,661 | 🐛 65 | 🌐 TypeScript | 📅 2026-11-29 - [demo/docs](https://reakit.io/docs/button/) Toolkit for building accessible rich web apps
-* [grommet](https://github.com/grommet/grommet) ⭐ 8,351 | 🐛 497 | 🌐 JavaScript | 📅 2026-11-24 - The most advanced UX framework for enterprise applications.
+* [semi-design](https://github.com/DouyinFE/semi-design) ⭐ 10,507 | 🐛 145 | 🌐 TypeScript | 📅 2026-11-24 - [demo/docs](https://semi.design/) - A modern, comprehensive, flexible design system.
+* [carbon](https://github.com/carbon-design-system/carbon) ⭐ 9,663 | 🐛 1,187 | 🌐 TypeScript | 📅 2026-12-01 - [demo/docs](https://www.carbondesignsystem.com/) - A design system built by IBM.
+* [reakit](https://github.com/ariakit/ariakit) ⭐ 8,661 | 🐛 64 | 🌐 TypeScript | 📅 2026-12-01 - [demo/docs](https://reakit.io/docs/button/) Toolkit for building accessible rich web apps
+* [grommet](https://github.com/grommet/grommet) ⭐ 8,352 | 🐛 495 | 🌐 JavaScript | 📅 2026-11-30 - The most advanced UX framework for enterprise applications.
 * [primereact](https://github.com/primefaces/primereact) ⭐ 8,310 | 🐛 320 | 🌐 CSS | 📅 2026-11-23 - A complete UI Framework with 50+ components featuring material, bootstrap and custom themes.
-* [searchkit](https://github.com/searchkit/searchkit) ⭐ 4,860 | 🐛 30 | 🌐 TypeScript | 📅 2026-11-29 - React UI components / widgets. The easiest way to build a great search experience with Elasticsearch.
+* [searchkit](https://github.com/searchkit/searchkit) ⭐ 4,859 | 🐛 30 | 🌐 TypeScript | 📅 2026-11-29 - React UI components / widgets. The easiest way to build a great search experience with Elasticsearch.
 * [ChatUI](https://github.com/alibaba/ChatUI) ⭐ 4,463 | 🐛 54 | 🌐 TypeScript | 📅 2026-10-12 - [demo/docs](https://chatui.io/) - The UI design language and React library for Conversational UI
 * [gestalt](https://github.com/pinterest/gestalt) ⭐ 4,389 | 🐛 12 | 🌐 TypeScript | 📅 2026-10-05 - [demo/docs](https://pinterest.github.io/gestalt/#/) - A set of components that supports Pinterest’s design language.
-* [kokonut-ui](https://github.com/kokonut-labs/kokonutui) ⭐ 2,447 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28 - Free Modern and Customizable UI components.
-* [flowbite-react](https://github.com/themesberg/flowbite-react) ⭐ 2,149 | 🐛 198 | 🌐 TypeScript | 📅 2026-10-30 - Open-source UI component library based on React, Tailwind CSS, and Flowbite.
-* [untitled-ui-react](https://github.com/untitleduico/react) ⭐ 2,026 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-25 - [demo](https://www.untitledui.com/react/) - Beautifully crafted collection of components built with React Aria and Tailwind CSS.
+* [kokonut-ui](https://github.com/kokonut-labs/kokonutui) ⭐ 2,450 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28 - Free Modern and Customizable UI components.
+* [flowbite-react](https://github.com/themesberg/flowbite-react) ⭐ 2,150 | 🐛 198 | 🌐 TypeScript | 📅 2026-10-30 - Open-source UI component library based on React, Tailwind CSS, and Flowbite.
+* [untitled-ui-react](https://github.com/untitleduico/react) ⭐ 2,028 | 🐛 7 | 🌐 TypeScript | 📅 2026-12-01 - [demo](https://www.untitledui.com/react/) - Beautifully crafted collection of components built with React Aria and Tailwind CSS.
 * [orbit](https://github.com/kiwicom/orbit) ⭐ 1,437 | 🐛 49 | 🌐 TypeScript | 📅 2026-07-06 - Components for building travel oriented projects.
 * [shineout](https://github.com/sheinsight/shineout) ⭐ 938 | 🐛 55 | 🌐 TypeScript | 📅 2026-10-27 - [demo](https://shine.wiki/1.4.x/en/components/GetStart) - Chinese-friendly set of components: form elements, navigation, table, tree, tree select drop-down etc.
 * [CoreUI for React](https://github.com/coreui/coreui-react) ⭐ 715 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-24 - [demo/docs](https://coreui.io/react) - Open Source UI components library.
@@ -719,7 +719,7 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 #### Material Design
 
-* 🚀 [Material UI](https://github.com/mui/material-ui) ⭐ 99,424 | 🐛 1,514 | 🌐 JavaScript | 📅 2026-11-29 - Full suite of components. Build your own design system, or start with Material Design.
+* 🚀 [Material UI](https://github.com/mui/material-ui) ⭐ 99,429 | 🐛 1,504 | 🌐 JavaScript | 📅 2026-12-01 - Full suite of components. Build your own design system, or start with Material Design.
   * [Autocomplete](https://mui.com/material-ui/react-autocomplete/) - Accessible autocomplete, combobox, multiselect
   * [Material Icons](https://mui.com/material-ui/material-icons/) - 1,000+ SVG material icons.
   * [Modal](https://mui.com/material-ui/react-modal/) - Accessible modal dialog component.
@@ -733,16 +733,16 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 ### Mobile
 
-* [antd-mobile](https://github.com/ant-design/ant-design-mobile) ⭐ 12,105 | 🐛 225 | 🌐 TypeScript | 📅 2026-11-26 - Configurable Mobile UI from China.
+* [antd-mobile](https://github.com/ant-design/ant-design-mobile) ⭐ 12,107 | 🐛 224 | 🌐 TypeScript | 📅 2026-11-30 - Configurable Mobile UI from China.
 * [OnsenUI](https://github.com/OnsenUI/OnsenUI/) ⭐ 8,849 | 🐛 15 | 🌐 JavaScript | 📅 2026-06-17 - [demo/docs](https://onsen.io/v2/guide/react/) - Mobile app framework with Material and flat (iOS) designs. Based on Web Components.
 * [Ionic React](https://ionicframework.com/blog/announcing-ionic-react/) - Ionic Framework: easily build Android, Desktop and Progressive Web Apps with one code base.
 
 ### Component Collections
 
-* [refine](https://github.com/pankod/refine) ⭐ 36,088 | 🐛 83 | 🌐 TypeScript | 📅 2026-09-10 - [demo](https://example.refine.dev) - [docs](https://refine.dev/docs) - Build data-intensive applications in no time. It ships with Ant Design System, an enterprise-level UI toolkit.
-* [react-admin](https://github.com/marmelab/react-admin) ⭐ 27,007 | 🐛 70 | 🌐 TypeScript | 📅 2026-11-24 - Build admin user experiences on top of REST and GraphQL services.
-* [blueprint](https://github.com/palantir/blueprint) ⭐ 22,240 | 🐛 1,031 | 🌐 TypeScript | 📅 2026-11-27 - [demo](https://blueprintjs.com/) - [docs](https://blueprintjs.com/docs/) - UI toolkit for building complex, data-dense web interfaces for desktop (not mobile) applications.
-* [rsuite](https://github.com/rsuite/rsuite) ⭐ 8,697 | 🐛 259 | 🌐 TypeScript | 📅 2026-11-25 - [demo/docs](https://rsuitejs.com/) - Suite of components for "enterprise system products".
+* [refine](https://github.com/pankod/refine) ⭐ 36,093 | 🐛 85 | 🌐 TypeScript | 📅 2026-09-10 - [demo](https://example.refine.dev) - [docs](https://refine.dev/docs) - Build data-intensive applications in no time. It ships with Ant Design System, an enterprise-level UI toolkit.
+* [react-admin](https://github.com/marmelab/react-admin) ⭐ 27,011 | 🐛 69 | 🌐 TypeScript | 📅 2026-11-30 - Build admin user experiences on top of REST and GraphQL services.
+* [blueprint](https://github.com/palantir/blueprint) ⭐ 22,243 | 🐛 1,038 | 🌐 TypeScript | 📅 2026-12-01 - [demo](https://blueprintjs.com/) - [docs](https://blueprintjs.com/docs/) - UI toolkit for building complex, data-dense web interfaces for desktop (not mobile) applications.
+* [rsuite](https://github.com/rsuite/rsuite) ⭐ 8,696 | 🐛 259 | 🌐 TypeScript | 📅 2026-11-25 - [demo/docs](https://rsuitejs.com/) - Suite of components for "enterprise system products".
 * [aframe-react](https://github.com/ngokevin/aframe-react) ⭐ 1,428 | 🐛 42 | 🌐 JavaScript | 📅 2024-06-19 - Build virtual reality experiences with A-Frame and React.
 * [shards-react](https://github.com/DesignRevision/shards-react) ⭐ 760 | 🐛 49 | 🌐 JavaScript | 📅 2023-01-03 - [docs/demo](https://designrevision.com/docs/shards-react/getting-started) - A beautiful and modern React design system. Freemium.
 * [Tailwindadmin](https://github.com/Tailwind-Admin/free-tailwind-admin-dashboard-template) ⭐ 294 | 🐛 2 | 🌐 TypeScript | 📅 2026-05-26 - [docs](https://tailwind-admin.com/components) - A collection of Ready-made ShadCN UI components you can directly plug into your React/Next.js projects.
@@ -783,7 +783,7 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 #### Keyboard Events
 
-* [react-hotkeys](https://github.com/chrisui/react-hotkeys) ⭐ 2,150 | 🐛 108 | 🌐 JavaScript | 📅 2023-01-04 - Declarative hotkey and focus area management for React.
+* [react-hotkeys](https://github.com/chrisui/react-hotkeys) ⭐ 2,151 | 🐛 108 | 🌐 JavaScript | 📅 2023-01-04 - Declarative hotkey and focus area management for React.
 * [react-keydown](https://github.com/glortho/react-keydown) ⭐ 495 | 🐛 17 | 🌐 JavaScript | 📅 2026-07-16 - Lightweight keydown wrapper for React components.
 * [react-key-handler](https://github.com/ayrton/react-key-handler) ⭐ 387 | 🐛 6 | 🌐 JavaScript | 📅 2018-09-05 - React component to handle keyboard events.
 * [react-shortcuts](https://github.com/avocode/react-shortcuts) ⭐ 327 | 🐛 52 | 🌐 JavaScript | 📅 2022-12-07 - Manage keyboard shortcuts from one place.
@@ -832,10 +832,10 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 *Data flow / data management / data stores / components state / data flow*
 
-* [redux](https://github.com/reactjs/redux) ⭐ 61,429 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-24 - Predictable state container for JavaScript apps.
-* [zustand](https://zustand.surge.sh/) - [docs](https://github.com/pmndrs/zustand) ⭐ 59,075 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-23 - A fast bearbones state-management solution using simplified flux principles and boilerplate-free hook api.
-* [RxDB](https://rxdb.info/) - [demo](https://github.com/pubkey/rxdb/tree/master/examples/react) ⭐ 23,448 | 🐛 24 | 🌐 TypeScript | 📅 2026-11-29 - [docs](https://rxdb.info/quickstart.html) A fast, local first, reactive Database for JavaScript Applications
-* [react-redux](https://github.com/reactjs/react-redux) ⭐ 23,423 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-26 - Official React bindings for Redux.
+* [redux](https://github.com/reactjs/redux) ⭐ 61,428 | 🐛 19 | 🌐 TypeScript | 📅 2026-11-24 - Predictable state container for JavaScript apps.
+* [zustand](https://zustand.surge.sh/) - [docs](https://github.com/pmndrs/zustand) ⭐ 59,090 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-30 - A fast bearbones state-management solution using simplified flux principles and boilerplate-free hook api.
+* [RxDB](https://rxdb.info/) - [demo](https://github.com/pubkey/rxdb/tree/master/examples/react) ⭐ 23,449 | 🐛 19 | 🌐 TypeScript | 📅 2026-12-01 - [docs](https://rxdb.info/quickstart.html) A fast, local first, reactive Database for JavaScript Applications
+* [react-redux](https://github.com/reactjs/react-redux) ⭐ 23,422 | 🐛 14 | 🌐 TypeScript | 📅 2026-12-01 - Official React bindings for Redux.
 * [reselect](https://github.com/reactjs/reselect) ⭐ 18,999 | 🐛 42 | 🌐 TypeScript | 📅 2026-10-28 - Selector library for Redux.
 * [effector-react](https://github.com/effector/effector) ⭐ 4,852 | 🐛 170 | 🌐 TypeScript | 📅 2026-11-26 - React bindings for effector, an effective multi-store state manager.
 * [cerebral](https://github.com/cerebral/cerebral) ⭐ 1,997 | 🐛 7 | 🌐 JavaScript | 📅 2026-03-20 - A state controller with its own debugger.
@@ -851,14 +851,14 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 ### Form Logic
 
-* [react-hook-form](https://github.com/react-hook-form/react-hook-form) ⭐ 44,929 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-28 - React hooks for form validation without the hassle.
-* [formik](https://github.com/jaredpalmer/formik) ⭐ 34,291 | 🐛 842 | 🌐 TypeScript | 📅 2025-11-10 - Build forms without tears and supports Validation in ease.
-* [react-jsonschema-form](https://github.com/mozilla-services/react-jsonschema-form) ⭐ 15,946 | 🐛 68 | 🌐 TypeScript | 📅 2026-11-29 - A React component for building Web forms from JSONSchema.
+* [react-hook-form](https://github.com/react-hook-form/react-hook-form) ⭐ 44,926 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-28 - React hooks for form validation without the hassle.
+* [formik](https://github.com/jaredpalmer/formik) ⭐ 34,292 | 🐛 842 | 🌐 TypeScript | 📅 2025-11-10 - Build forms without tears and supports Validation in ease.
+* [react-jsonschema-form](https://github.com/mozilla-services/react-jsonschema-form) ⭐ 15,947 | 🐛 77 | 🌐 TypeScript | 📅 2026-12-01 - A React component for building Web forms from JSONSchema.
 * [Formily](https://github.com/alibaba/formily) ⭐ 12,589 | 🐛 144 | 🌐 TypeScript | 📅 2025-06-21 - High performance, extensible, and Typescript friendly
 * [react-final-form](https://github.com/final-form/react-final-form) ⭐ 7,430 | 🐛 379 | 🌐 JavaScript | 📅 2026-05-30 - Subscription-based form state management
-* [surveyjs](https://github.com/surveyjs/survey-library) ⭐ 4,944 | 🐛 442 | 🌐 TypeScript | 📅 2026-11-29 - The advanced Survey and Form library
+* [surveyjs](https://github.com/surveyjs/survey-library) ⭐ 4,944 | 🐛 438 | 🌐 TypeScript | 📅 2026-11-30 - The advanced Survey and Form library
 * [formsy-react](https://github.com/formsy/formsy-react/) ⭐ 762 | 🐛 38 | 🌐 TypeScript | 📅 2026-11-17 - A form input builder and validator for React JS.
-* [data-driven-forms](https://github.com/data-driven-forms/react-forms) ⭐ 324 | 🐛 40 | 🌐 JavaScript | 📅 2026-11-28 - A declarative way for building forms with all the functionality.
+* [data-driven-forms](https://github.com/data-driven-forms/react-forms) ⭐ 324 | 🐛 40 | 🌐 JavaScript | 📅 2026-11-30 - A declarative way for building forms with all the functionality.
 * [react-formawesome](https://github.com/MAKARD/react-formawesome) ⭐ 7 | 🐛 5 | 🌐 TypeScript | 📅 2023-04-29 - Complex library for creating awesome forms.
 * [hook-form-react](https://github.com/luoanb/hook-form-react) ⭐ 6 | 🐛 0 | 🌐 TypeScript | 📅 2025-06-29 - [docs](https://luoanb.github.io/hook-form-react) - A lightweight, dependency-free solution React hooks for form validation.
 * [react-client-validation](https://github.com/0529bill/react-client-validation) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2023-03-16 - Simple and super lightweight validation for React.
@@ -866,9 +866,9 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 ### Router
 
-* [react-router](https://github.com/reactjs/react-router) ⭐ 56,658 | 🐛 195 | 🌐 TypeScript | 📅 2026-11-27 - A complete routing library for React.
-* [tanstack-router](https://github.com/TanStack/router) ⭐ 15,391 | 🐛 866 | 🌐 TypeScript | 📅 2026-11-29 - Type-safe router with built-in caching & URL state management
-* [wouter](https://github.com/molefrog/wouter) ⭐ 7,920 | 🐛 31 | 🌐 TypeScript | 📅 2026-11-27 - A minimalist-friendly \~1.3KB routing library. Nothing else but hooks.
+* [react-router](https://github.com/reactjs/react-router) ⭐ 56,656 | 🐛 184 | 🌐 TypeScript | 📅 2026-11-30 - A complete routing library for React.
+* [tanstack-router](https://github.com/TanStack/router) ⭐ 15,401 | 🐛 869 | 🌐 TypeScript | 📅 2026-12-01 - Type-safe router with built-in caching & URL state management
+* [wouter](https://github.com/molefrog/wouter) ⭐ 7,921 | 🐛 31 | 🌐 TypeScript | 📅 2026-11-27 - A minimalist-friendly \~1.3KB routing library. Nothing else but hooks.
 * [universal-router](https://github.com/kriasoft/universal-router) ⭐ 1,790 | 🐛 37 | 🌐 TypeScript | 📅 2026-01-20 - A simple middleware-style router for isomorphic JavaScript web apps.
 * [react-router-component](https://github.com/STRML/react-router-component) ⭐ 870 | 🐛 41 | 🌐 JavaScript | 📅 2026-11-18 - Declarative router component for React.
 * [react-router-scroll](https://github.com/taion/react-router-scroll) ⭐ 827 | 🐛 14 | 🌐 JavaScript | 📅 2022-12-06 - React Router scroll management.
@@ -884,13 +884,13 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 ### Communication with server
 
-* [query](https://github.com/TanStack/query) ⭐ 50,715 | 🐛 139 | 🌐 TypeScript | 📅 2026-11-28 - [docs](https://tanstack.com/query/v4) Powerful asynchronous state management, server-state utilities and data fetching for TS/JS, React, Solid, Svelte and Vue.
+* [query](https://github.com/TanStack/query) ⭐ 50,732 | 🐛 140 | 🌐 TypeScript | 📅 2026-11-30 - [docs](https://tanstack.com/query/v4) Powerful asynchronous state management, server-state utilities and data fetching for TS/JS, React, Solid, Svelte and Vue.
 * [apollo-client](https://github.com/apollostack/apollo-client) ⭐ 19,774 | 🐛 412 | 🌐 TypeScript | 📅 2026-11-29 - A simple caching client for any GraphQL server and UI framework.
-* [react-relay](https://github.com/facebook/relay) ⭐ 18,986 | 🐛 868 | 🌐 Rust | 📅 2026-11-28 - Relay is a JavaScript framework for building data-driven React applications.
+* [react-relay](https://github.com/facebook/relay) ⭐ 18,987 | 🐛 870 | 🌐 Rust | 📅 2026-12-01 - Relay is a JavaScript framework for building data-driven React applications.
 
 ### CSS / Style
 
-* [styled-components](https://github.com/styled-components/styled-components) ⭐ 41,039 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-26 - Visual primitives for the component age.
+* [styled-components](https://github.com/styled-components/styled-components) ⭐ 41,036 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-26 - Visual primitives for the component age.
 * [stitches](https://github.com/stitchesjs/stitches) ⚠️ Archived - CSS-in-JS with near-zero runtime, SSR, multi-variant support.
 * [react-responsive](https://github.com/contra/react-responsive) ⭐ 7,181 | 🐛 5 | 🌐 TypeScript | 📅 2025-03-01 - Media queries in react for responsive design.
 * [aphrodite](https://github.com/Khan/aphrodite) ⭐ 5,335 | 🐛 90 | 🌐 JavaScript | 📅 2025-07-24 - It's inline styles, but they work!.
@@ -916,13 +916,13 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 *Scaffold / starter kit / Yeoman generator / stack ensemble / seed*
 
-* [create-react-app](https://github.com/facebookincubator/create-react-app) ⭐ 103,217 | 🐛 2,406 | 🌐 JavaScript | 📅 2025-02-15 - Create React apps with no build configuration.
-* [electron-react-boilerplate](https://github.com/chentsulin/electron-react-boilerplate) ⭐ 24,242 | 🐛 15 | 🌐 TypeScript | 📅 2026-10-30 - Live editing development on desktop app.
+* [create-react-app](https://github.com/facebookincubator/create-react-app) ⭐ 103,214 | 🐛 2,406 | 🌐 JavaScript | 📅 2025-02-15 - Create React apps with no build configuration.
+* [electron-react-boilerplate](https://github.com/chentsulin/electron-react-boilerplate) ⭐ 24,240 | 🐛 15 | 🌐 TypeScript | 📅 2026-10-30 - Live editing development on desktop app.
 * [nwb](https://github.com/insin/nwb) ⚠️ Archived - CLI tool and devDependency for React apps & components and npm modules.
 * [react-hot-boilerplate](https://github.com/gaearon/react-hot-boilerplate) ⭐ 3,877 | 🐛 14 | 🌐 JavaScript | 📅 2020-08-21 - Minimal live-editing boilerplate for your next ReactJS project.
 * [generator-starhackit](https://github.com/FredericHeem/starhackit) ⭐ 1,266 | 🐛 12 | 🌐 JavaScript | 📅 2023-12-16 - Full-stack starter kit.
 * [rockpack](https://github.com/AlexSergey/rockpack) ⭐ 1,143 | 🐛 19 | 🌐 TypeScript | 📅 2026-11-25 - Simple solution for creating React application with SSR, bundling, linting, testing within 5 minutes.
-* [extensive-react-boilerplate](https://github.com/brocoders/extensive-react-boilerplate) ⭐ 512 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-28 - Boilerplate with Next.js, Auth (Sign in, Sign up, Reset password, Confirm email, Refresh Token), Material UI, React Hook Form, I18N, File uploads (support local and Amazon S3 drivers), Tests, CI.
+* [extensive-react-boilerplate](https://github.com/brocoders/extensive-react-boilerplate) ⭐ 512 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-30 - Boilerplate with Next.js, Auth (Sign in, Sign up, Reset password, Confirm email, Refresh Token), Material UI, React Hook Form, I18N, File uploads (support local and Amazon S3 drivers), Tests, CI.
 * [elegant](https://github.com/elegantframework/elegant-cli) ⭐ 220 | 🐛 24 | 🌐 TypeScript | 📅 2025-02-17 - [docs](https://www.elegantframework.com/docs/installation) - [demo](https://www.elegantframework.com/) - A simple React framework for rapidly building beautiful and expressive web applications with Next.js, Tailwind CSS, and Markdown loading.
 * [crisp-react](https://github.com/winwiz1/crisp-react) ⭐ 190 | 🐛 16 | 🌐 TypeScript | 📅 2023-03-14 - Express integration in TypeScript with support for multiple SPAs and pitfall avoidance.
 * [phoenix](https://github.com/Sazito/phoenix) ⭐ 160 | 🐛 20 | 🌐 JavaScript | 📅 2023-10-30 - A simple boilerplate that helps you make your react application with Server Side Rendering & Localization support.
@@ -959,9 +959,9 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 *Internationalization / L10n / localization / translation*
 
-* [react-intl](https://github.com/yahoo/react-intl) ⭐ 14,757 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-29 - Internationalize React apps.
-* [react-i18next](https://github.com/i18next/react-i18next) ⭐ 10,074 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-22 - Internationalization for react done right. Using the i18next i18n ecosystem.
-* [js-lingui](https://github.com/lingui/js-lingui) ⭐ 5,941 | 🐛 54 | 🌐 TypeScript | 📅 2026-11-19 - [docs](https://lingui.js.org) – A readable, automated, and optimized (5 kb) internationalization for JavaScript.
+* [react-intl](https://github.com/yahoo/react-intl) ⭐ 14,757 | 🐛 11 | 🌐 TypeScript | 📅 2026-12-01 - Internationalize React apps.
+* [react-i18next](https://github.com/i18next/react-i18next) ⭐ 10,075 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-30 - Internationalization for react done right. Using the i18next i18n ecosystem.
+* [js-lingui](https://github.com/lingui/js-lingui) ⭐ 5,940 | 🐛 54 | 🌐 TypeScript | 📅 2026-11-19 - [docs](https://lingui.js.org) – A readable, automated, and optimized (5 kb) internationalization for JavaScript.
 * [react-intl-universal](https://github.com/alibaba/react-intl-universal) ⭐ 1,354 | 🐛 43 | 🌐 JavaScript | 📅 2026-11-20 - [demo](https://g.alicdn.com/alishu/common/0.0.95/intl-example/index.html) Internationalize React apps. Not only for React.Component but also for Vanilla JS.
 * [@tolgee/react](https://github.com/tolgee/tolgee-js/tree/main/packages/react) ⭐ 261 | 🐛 46 | 🌐 TypeScript | 📅 2026-11-27 - [docs](https://tolgee.io/docs/web/using_with_react/installation) – Web-based localization tool enabling users to translate directly in the React app they develop
 * [react-translate-maker](https://github.com/CherryProjects/react-translate-maker) ⭐ 36 | 🐛 2 | 🌐 JavaScript | 📅 2020-05-04 - Universal internationalization (i18n) open source library for React.
@@ -969,12 +969,12 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 ### Framework bindings / integrations
 
-* [react-on-rails](https://github.com/shakacode/react_on_rails) ⭐ 5,190 | 🐛 98 | 🌐 Ruby | 📅 2026-11-29 - Integration of React + Webpack + Rails to build Universal (Isomorphic) Apps.
+* [react-on-rails](https://github.com/shakacode/react_on_rails) ⭐ 5,190 | 🐛 91 | 🌐 Ruby | 📅 2026-12-01 - Integration of React + Webpack + Rails to build Universal (Isomorphic) Apps.
 * [reactfire](https://github.com/firebase/reactfire) ⭐ 3,567 | 🐛 46 | 🌐 TypeScript | 📅 2026-11-17 - ReactJS mixin for easy Firebase integration.
 * [react-unity-webgl](https://github.com/elraccoone/react-unity-webgl) ⭐ 1,887 | 🐛 22 | 🌐 TypeScript | 📅 2026-05-08 - Unity intergration with two-way communication using a built-in Event System.
 * [react-d3-library](https://github.com/react-d3-library/react-d3-library) ⭐ 1,531 | 🐛 21 | 🌐 JavaScript | 📅 2021-03-04 - Open source library for using D3 in React.
 * [react-three-renderer](https://github.com/toxicFork/react-three-renderer) ⚠️ Archived - Render into a three.js canvas using React.
-* [backbone-react-component](https://github.com/magalhas/backbone-react-component) ⭐ 807 | 🐛 10 | 🌐 JavaScript | 📅 2024-09-02 - A bit of nifty glue that automatically plugs your Backbone models.
+* [backbone-react-component](https://github.com/magalhas/backbone-react-component) ⭐ 807 | 🐛 9 | 🌐 JavaScript | 📅 2024-09-02 - A bit of nifty glue that automatically plugs your Backbone models.
 * [react-elm-components](https://github.com/evancz/react-elm-components) ⭐ 780 | 🐛 14 | 🌐 Elm | 📅 2026-02-25 - Write React components in Elm.
 * [reactive-elements](https://github.com/PixelsCommander/ReactiveElements) ⭐ 696 | 🐛 33 | 🌐 JavaScript | 📅 2022-12-09 - Allows to use React.js component as HTML element (web component).
 * [react-lottie-player](https://github.com/mifi/react-lottie-player) ⭐ 530 | 🐛 22 | 🌐 JavaScript | 📅 2026-11-05 - [demo](https://mifi.github.io/react-lottie-player/) - Declarative lottie animation player.
@@ -1002,7 +1002,7 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 ### UI
 
-* [inferno](https://github.com/trueadm/inferno) ⭐ 16,457 | 🐛 36 | 🌐 JavaScript | 📅 2026-11-27 - An extremely fast, React-like JavaScript library for building modern user interfaces.
+* [inferno](https://github.com/trueadm/inferno) ⭐ 16,459 | 🐛 36 | 🌐 JavaScript | 📅 2026-11-27 - An extremely fast, React-like JavaScript library for building modern user interfaces.
 * [react-fastclick](https://github.com/JakeSidSmith/react-fastclick) ⭐ 484 | 🐛 13 | 🌐 JavaScript | 📅 2018-01-22 - Fast Touch Events for React.
 * [react-static-container](https://github.com/reactjs/react-static-container) ⚠️ Archived - Renders static content efficiently.
 
@@ -1016,7 +1016,7 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 * [react-virtualized](https://github.com/bvaughn/react-virtualized) ⭐ 27,074 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-25 - React components for efficiently rendering large lists and tabular data.
 * [react-lazyload](https://github.com/jasonslyvia/react-lazyload) ⭐ 5,880 | 🐛 160 | 🌐 JavaScript | 📅 2024-04-01 - Lazyload your Component, Image or anything matters the performance.
 * [react-infinite](https://github.com/seatgeek/react-infinite) ⚠️ Archived - A browser-ready efficient scrolling container based on UITableView.
-* [react-lazy-load](https://github.com/loktar00/react-lazy-load) ⭐ 980 | 🐛 20 | 🌐 TypeScript | 📅 2024-10-14 - React component that renders children elements when they enter the viewport.
+* [react-lazy-load](https://github.com/loktar00/react-lazy-load) ⭐ 981 | 🐛 20 | 🌐 TypeScript | 📅 2024-10-14 - React component that renders children elements when they enter the viewport.
 * [react-infinite-grid](https://github.com/ggordan/react-infinite-grid) ⭐ 201 | 🐛 10 | 🌐 JavaScript | 📅 2020-07-15 - A React component which renders a grid of elements.
 
 ### App Size
@@ -1035,9 +1035,9 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 ### Test
 
-* [playwright](https://github.com/microsoft/playwright) ⭐ 101,330 | 🐛 69 | 🌐 TypeScript | 📅 2026-11-27 enables reliable end-to-end testing for modern web apps.
-* [jest-cli](https://github.com/facebook/jest) ⭐ 45,479 | 🐛 287 | 🌐 TypeScript | 📅 2026-11-29 - Painless JavaScript Testing.
-* [enzyme](https://github.com/airbnb/enzyme) ⭐ 19,797 | 🐛 282 | 🌐 JavaScript | 📅 2025-10-22 - JavaScript Testing utilities for React.
+* [playwright](https://github.com/microsoft/playwright) ⭐ 101,447 | 🐛 78 | 🌐 TypeScript | 📅 2026-11-30 enables reliable end-to-end testing for modern web apps.
+* [jest-cli](https://github.com/facebook/jest) ⭐ 45,479 | 🐛 285 | 🌐 TypeScript | 📅 2026-11-30 - Painless JavaScript Testing.
+* [enzyme](https://github.com/airbnb/enzyme) ⭐ 19,798 | 🐛 282 | 🌐 JavaScript | 📅 2025-10-22 - JavaScript Testing utilities for React.
 * [redux-test-recorder](https://github.com/conorhastings/redux-test-recorder) ⭐ 490 | 🐛 2 | 🌐 JavaScript | 📅 2016-10-11 - A redux middleware to automatically generate tests for reducers through ui interaction.
 * [react-unit](https://github.com/pzavolinsky/react-unit) ⭐ 193 | 🐛 3 | 🌐 JavaScript | 📅 2018-02-19 - Lightweight unit test library for ReactJS.
 * [unexpected-react](https://github.com/bruderstein/unexpected-react) ⭐ 184 | 🐛 23 | 🌐 JavaScript | 📅 2021-03-23 - Plugin for unexpected to enable testing the full React virtual DOM, and also the shallow renderer.
@@ -1045,7 +1045,7 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 ### Redux
 
-* [redux-devtools](https://github.com/gaearon/redux-devtools) ⭐ 14,376 | 🐛 149 | 🌐 TypeScript | 📅 2026-11-29 - DevTools for Redux with hot reloading, action replay, and customizable UI.
+* [redux-devtools](https://github.com/gaearon/redux-devtools) ⭐ 14,376 | 🐛 149 | 🌐 TypeScript | 📅 2026-12-01 - DevTools for Redux with hot reloading, action replay, and customizable UI.
 * [remote-redux-devtools](https://github.com/zalmoxisus/remote-redux-devtools) ⭐ 1,794 | 🐛 63 | 🌐 JavaScript | 📅 2023-04-25 - Redux DevTools remotely.
 * [redux-devtools-dock-monitor](https://github.com/gaearon/redux-devtools-dock-monitor) ⭐ 401 | 🐛 5 | 🌐 JavaScript | 📅 2020-06-24 - A resizable and movable dock for Redux DevTools monitors.
 * [redux-devtools-log-monitor](https://github.com/gaearon/redux-devtools-log-monitor) ⭐ 304 | 🐛 8 | 🌐 JavaScript | 📅 2017-11-11 - The default monitor for Redux DevTools with a tree view.
@@ -1055,14 +1055,14 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 ### Inspect
 
-* [reactotron](https://github.com/reactotron/reactotron) ⭐ 15,601 | 🐛 158 | 🌐 TypeScript | 📅 2026-11-12 - A CLI and OS X app for inspecting your React JS and React Native apps.
+* [reactotron](https://github.com/reactotron/reactotron) ⭐ 15,603 | 🐛 158 | 🌐 TypeScript | 📅 2026-11-12 - A CLI and OS X app for inspecting your React JS and React Native apps.
 * [react-inspector](https://github.com/xyc/react-inspector) ⭐ 853 | 🐛 32 | 🌐 TypeScript | 📅 2026-03-31 - Power of Browser DevTools inspectors right inside your React app.
 * [fluxguard](https://fluxguard.com) - PROD change monitoring that highlights all DOM + design changes.
 * [Tail Lens](https://taillens.io) - Tailwind editor in browser : Inspect, edit, preview, copy.
 
 ### Miscellaneous
 
-* [standard-react](https://github.com/feross/standard) ⭐ 29,426 | 🐛 128 | 🌐 JavaScript | 📅 2025-07-11 - JavaScript Standard Style Guide.
+* [standard-react](https://github.com/feross/standard) ⭐ 29,429 | 🐛 128 | 🌐 JavaScript | 📅 2025-07-11 - JavaScript Standard Style Guide.
 * [react-styleguidist](https://github.com/sapegin/react-styleguidist) ⭐ 11,045 | 🐛 245 | 🌐 TypeScript | 📅 2025-01-07 - React style guide generator.
 * [cosmos-js](https://github.com/skidding/cosmos) ⭐ 8,699 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-27 - DX tool for designing truly encapsulated React components.
 * [react-device-frameset](https://github.com/zheeeng/react-device-frameset) ⭐ 111 | 🐛 4 | 🌐 TypeScript | 📅 2024-04-04 - React device frameset component.
@@ -1086,7 +1086,7 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 ### Static Website Generator
 
-* [gatsby](https://github.com/gatsbyjs/gatsby) ⭐ 55,920 | 🐛 462 | 🌐 JavaScript | 📅 2026-11-25 - Transform plain text into dynamic blogs and websites using React.js.
+* [gatsby](https://github.com/gatsbyjs/gatsby) ⭐ 55,917 | 🐛 461 | 🌐 JavaScript | 📅 2026-11-30 - Transform plain text into dynamic blogs and websites using React.js.
 
 ## Cloud Solutions
 
@@ -1100,4 +1100,4 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
